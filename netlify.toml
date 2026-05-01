@@ -1,0 +1,9 @@
+[build]
+  command = "cd dag-app && npm run build"
+  publish = "dag-app/dist"
+  environment = { NODE_VERSION = "18" }
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

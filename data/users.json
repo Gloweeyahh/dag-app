@@ -1,0 +1,30 @@
+[
+  {
+    "id": "bef427f9-1e25-4793-8e51-ed81bedab149",
+    "email": "glowemeka@gmail.com",
+    "password": "$2b$10$abpCQsu1X15yWlENGndlb.ktuuScqKi/cRK7YpuuVWFrBeo8Vh3tS",
+    "createdAt": "2026-04-30T04:07:02.022Z",
+    "firstName": "Gloria",
+    "lastName": "Emeka",
+    "phone": "",
+    "businessName": "",
+    "address": ""
+  },
+  {
+    "id": "c1afe8c3-4a7a-45fa-b424-b8fa9d74b8ed",
+    "email": "login-test@example.com",
+    "password": "$2b$10$f7YqA9/kqo.dj3oqwEfl/eJHt6wGaC4bKtt/MMxtyQoxr0CrryyIq",
+    "createdAt": "2026-04-30T04:39:17.156Z"
+  },
+  {
+    "id": "ae978c9c-d3ce-4932-b09a-ccb7ab597a90",
+    "email": "glowmeka@gmail.com",
+    "password": "$2b$10$ADxfL3Ce4KzSloSKyy6piuqSzxVot5xKJsdmYutjkKbNmjWKs6MnW",
+    "createdAt": "2026-05-01T03:46:29.078Z",
+    "firstName": "Gloria",
+    "lastName": "Emeka",
+    "phone": "07036630817",
+    "businessName": "gg",
+    "address": "Back of Aso Estate, Sabon Lugbe 2, Fct Abuja"
+  }
+]
