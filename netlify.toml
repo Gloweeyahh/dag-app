@@ -1,0 +1,22 @@
+[build]
+  command = "cd dag-app && npm run build"
+  publish = "dag-app/dist"
+  environment = { NODE_VERSION = "18" }
+
+[functions]
+  directory = "netlify/functions"
+
+# Environment variables for functions
+[functions.environment]
+  JWT_SECRET = "your-production-jwt-secret-change-this"
+  RESEND_API_KEY = "your-resend-api-key"
+  ADMIN_EMAIL = "admin@yourdomain.com"
+  SENDER_EMAIL = "DAG System <noreply@yourdomain.com>"
+
+# SPA fallback - routes all other requests to index.html for React Router
+# Netlify automatically routes /.netlify/functions/* to function handlers
+# so this redirect only catches non-function routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

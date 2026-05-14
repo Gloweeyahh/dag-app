@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-inter bg-background text-gray-900 dark:bg-darkbg dark:text-white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* BUTTONS */
+
+.btn-primary {
+  @apply bg-primary text-white py-3 rounded-lg font-medium w-full active:scale-[0.98] transition;
+}
+
+
+.btn-back {
+  @apply bg-gray-200 text-gray-700 py-3 rounded-lg font-medium w-full dark:bg-darkcard dark:text-muted;
+}
+
+/* INPUT */
+
+.input {
+  @apply w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white dark:bg-darkcard dark:border-gray-700 dark:text-white;
+}
+
+/* CARD */
+
+.card {
+  @apply bg-card border border-gray-100 rounded-xl p-5 dark:bg-darkcard dark:border-gray-700;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* DARK MODE */
+
+/* Remove legacy dark mode selectors, now handled by Tailwind classes */
+
+.dark .text-gray-600 {
+  color: #94A3B8;
+}

@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Environment variables (local development)
+.env
+
+# package-lock for local
+package-lock.json

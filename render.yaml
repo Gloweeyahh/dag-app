@@ -1,0 +1,21 @@
+# Render deployment configuration
+# Note: This file is for reference only. Due to Render free tier limitations,
+# you'll need to set up the backend manually in the Render dashboard.
+#
+# To deploy:
+# 1. Create a new Web Service on Render
+# 2. Connect your GitHub repository
+# 3. Use these settings:
+#    - Build Command: cd backend && npm install
+#    - Start Command: cd backend && npm start
+# 4. Add environment variables in Render dashboard:
+#    - PORT: 3001
+#    - JWT_SECRET: (generate a secure random string)
+#    - RESEND_API_KEY: (your Resend API key)
+#    - ADMIN_EMAIL: (your admin email)
+#    - SENDER_EMAIL: (your verified sender email)
+# 5. After backend is deployed, deploy the frontend:
+#    - Create another Web Service for the static frontend
+#    - Build Command: cd dag-app && npm install && npm run build
+#    - Static Publish: dag-app/dist
+#    - Add VITE_API_URL environment variable pointing to your backend URL
