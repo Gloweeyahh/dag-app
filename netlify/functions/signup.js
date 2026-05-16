@@ -45,6 +45,6 @@ exports.handler = async (event, context) => {
     };
   } catch (error) {
     console.error('Signup error:', error);
-    return { statusCode: 500, body: JSON.stringify({ message: 'Server error' }) };
+    return { statusCode: 500, body: JSON.stringify({ message: `Server error: ${error.message}` }) };
   }
 };

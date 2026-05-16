@@ -1,12 +1,16 @@
 /**
  * File-based data store for Netlify Functions
- * Uses persistent JSON file for state that survives function invocations locally
+ * Uses /tmp for Netlify (persistent within execution), local data/ for dev
  */
 
 const fs = require('fs');
 const path = require('path');
 
-const dataDir = path.join(__dirname, '..', 'data');
+// Use /tmp on Netlify (writable), use local data/ for development
+const isNetlify = process.env.NETLIFY === 'true';
+const dataDir = isNetlify 
+  ? '/tmp/dag-data'
+  : path.join(__dirname, '..', 'data');
 const usersFile = path.join(dataDir, 'users.json');
 const JWT_SECRET = process.env.JWT_SECRET || 'dag-app-secret-key-change-in-production';
 

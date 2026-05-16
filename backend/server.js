@@ -8,7 +8,7 @@ const path = require('path');
 const { Resend } = require('resend');
 
 const app = express();
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 
 // ============ EMAIL CONFIGURATION (RESEND) ============
 const RESEND_API_KEY = process.env.RESEND_API_KEY || 'your-resend-api-key';
